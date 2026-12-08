@@ -1,11 +1,10 @@
 ---
-title: Set your repeater's scopes
+title: Set your repeater's regions
 description: Use the Repeater Scopes tool to get the region commands for your repeater's location, then copy and paste them into the repeater.
 ---
 
-A **scope** (MeshCore also calls it a **region**) is a label on a message that says which area the message is for,
-such as Tulsa or all of Oklahoma. A repeater only passes along scoped messages for the regions it has been told
-about. This guide gives your repeater the right regions for where it sits.
+A **region** is a named area, such as Tulsa or all of Oklahoma. A message can be sent to a region, and a repeater
+only passes that message along if it has been told about the region. This guide gives your repeater the right regions for where it sits.
 
 It takes about ten minutes. You look up the repeater's location in a tool, and the tool gives you three commands to
 copy and paste into the repeater.
@@ -24,7 +23,8 @@ You need:
 
 Open **[Repeater Scopes](https://corescope-dev.oklahomamesh.org/#/tools/region-def)**.
 
-You can also get there from CoreScope's menu: choose **Tools**, then **Repeater Scopes**.
+You can also get there from CoreScope's menu: choose **Tools**, then **Repeater Scopes**. That's the tool's name
+on screen; the regions it gives you are what this guide is about.
 
 :::note
 For now the tool is on the test copy of CoreScope, at `corescope-dev.oklahomamesh.org`. It isn't on the main
@@ -45,7 +45,7 @@ A dot appears on the map at that spot. Check that it's in the right place.
 A typed address is sent to OpenStreetMap to find it on the map. If you'd rather not send the address, click the
 map instead. A nearby street corner is close enough.
 
-![The Repeater Scopes tool after looking up a spot in Tulsa. The commands are in a box on the left, and the map on the right shows the Tulsa region highlighted.](repeater-scopes-tool.png)
+![The Repeater Scopes tool after looking up a spot in Tulsa. The commands are in a box on the left, and the map on the right shows the Tulsa region highlighted.](repeater-regions-tool.png)
 
 ## Step 3: Find your commands
 
@@ -156,7 +156,7 @@ regions under it. Remove those first.
 
 - **`region def us-south|* us us-ok tul`** creates the regions and sets how they nest: `tul` is inside `us-ok`,
   which is inside `us`. `us-south` sits beside them, for messages shared with meshes in neighbouring states.
-- **`region allowf *`** tells the repeater to keep passing along messages that carry no scope at all. A new
+- **`region allowf *`** tells the repeater to keep passing along messages that aren't sent to any region. A new
   repeater already does this, so for most people the line changes nothing.
 - **`region save`** stores the regions so they survive a restart.
 

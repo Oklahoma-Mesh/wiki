@@ -10,6 +10,10 @@ const discord = 'https://okme.sh/discord';
 
 export default defineConfig({
   site: wikiUrl,
+  // Old page addresses, so links that were already shared still land.
+  redirects: {
+    '/guides/repeater-scopes': '/guides/repeater-regions/',
+  },
   integrations: [
     starlight({
       title: 'Oklahoma Mesh Wiki',
