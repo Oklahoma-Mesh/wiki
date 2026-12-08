@@ -1,5 +1,5 @@
 ---
-title: Oklahoma Mesh Wiki
+title: Welcome
 description: How-to guides and notes from the people who use Oklahoma Mesh, a community MeshCore network.
 ---
 
