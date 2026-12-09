@@ -17,7 +17,7 @@ You need:
   update, see [Repeater setup](https://oklahomamesh.org/join/repeater-setup/) on the main website.
 - **The repeater's admin password.**
 - **A way to type commands into the repeater.** Either the MeshCore app on your phone, with a companion radio that
-  can reach the repeater, or a USB cable and a computer with Chrome or Edge.
+  can reach the repeater, or a USB cable and a computer with Chrome, Edge or Firefox.
 
 ## Step 1: Open the Repeater Scopes tool
 
@@ -80,7 +80,7 @@ Use whichever of these you have.
 **With a USB cable**
 
 1. Plug the repeater into your computer.
-2. Open [flasher.meshcore.io](https://flasher.meshcore.io) in Chrome or Edge.
+2. Open [flasher.meshcore.io](https://flasher.meshcore.io) in Chrome, Edge or Firefox.
 3. Choose **Console**, then pick the repeater from the list the browser shows.
 
 Either way, you end up with a box to type a command in and a place where the repeater's answers appear.
