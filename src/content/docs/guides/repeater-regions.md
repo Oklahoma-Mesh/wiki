@@ -21,15 +21,10 @@ You need:
 
 ## Step 1: Open the Repeater Scopes tool
 
-Open **[Repeater Scopes](https://corescope-dev.oklahomamesh.org/#/tools/region-def)**.
+Open **[Repeater Scopes](https://corescope.oklahomamesh.org/#/tools/region-def)**.
 
 You can also get there from CoreScope's menu: choose **Tools**, then **Repeater Scopes**. That's the tool's name
 on screen; the regions it gives you are what this guide is about.
-
-:::note
-For now the tool is on the test copy of CoreScope, at `corescope-dev.oklahomamesh.org`. It isn't on the main
-CoreScope yet.
-:::
 
 ## Step 2: Tell it where the repeater is
 
@@ -176,8 +171,7 @@ Every repeater in Oklahoma gets `us-south`, `us` and `us-ok`, plus the code for 
 | `csm` | West: Clinton, Weatherford, Elk City |
 | `end` | Northwest and Panhandle: Enid, Woodward, Guymon |
 
-`tul` and `okc` are in use. The other seven are a proposal that's still being talked over, so their names and
-edges may change. If they do, run the tool again and send the new lines.
+These nine are the regions for now. If a name or an edge changes later, run the tool again and send the new lines.
 
 ## References
 
