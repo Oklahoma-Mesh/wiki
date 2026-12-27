@@ -91,12 +91,15 @@ the next. Over the mesh an answer can take a few seconds.
    The repeater answers with its list of regions. For the Tulsa example:
 
    ```
-   * F
+   *^ F
     us-south F
     us F
      us-ok F
       tul F
    ```
+
+   The `^` marks the repeater's home region. It sits on the `*` line unless someone has changed it, and you
+   can leave it there.
 
 3. Copy the **second line**, `region allowf *`, paste it and send it. The repeater answers `OK`.
 4. Copy the **third line**, `region save`, paste it and send it. The repeater answers `OK`.
