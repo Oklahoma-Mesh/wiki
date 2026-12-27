@@ -120,8 +120,18 @@ Send this command:
 region
 ```
 
-The repeater answers with its list of regions again. Each code from your first line should be there, with an `F`
-after it. The `F` means the repeater passes along messages for that region.
+The repeater answers with its list of regions again, the same list as in Step 5. For the Tulsa example:
+
+```
+*^ F
+ us-south F
+ us F
+  us-ok F
+   tul F
+```
+
+Each code from your first line should be there, with an `F` after it. The `F` means the repeater passes along
+messages for that region.
 
 That's it. The repeater keeps these regions when it restarts.
 
